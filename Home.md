@@ -1,6 +1,8 @@
 ## Dev meetings
 
 We're holding dev meetings every other week. We discuss what we've been working on and what we'll work on next along with more philosophical things about opam-monorepo and how to make it a better tool for everyone. You can find the notes here:
+- [03/03/2022](dev-meeting-20220303)
+- [17/02/2022](dev-meeting-20220217)
 - [03/02/2022](dev-meeting-20220203)
 - [20/01/2022](dev-meeting-20220120)
 - [13/01/2022](dev-meeting-20220113)
